@@ -1,7 +1,7 @@
 # People You May Know: A Social Network Recommendation System
 
 ![Python Version](https://img.shields.io/badge/python-3.8%2B-blue.svg)
-![License](https://img.shields.io/badge/license-MIT-green.svg)
+
 
 A "People You May Know" recommendation system, similar to those found on social media platforms like Facebook and LinkedIn. This project is built entirely in **pure Python**, without any external libraries, to suggest potential friends to a user based on the number of mutual connections they share.
 
@@ -98,4 +98,5 @@ Recommendations for User 0:
 ├── social_network.py   # Contains the core algorithm and data representation
 └── README.md           # This file
 ```
+
 
